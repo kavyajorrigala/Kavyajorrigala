@@ -66,4 +66,4 @@ Technology| Skills
 
 <div align="center">💜 "Dream Big, Learn Every Day, Build Something Amazing!"
 
-⭐ Thanks for visiting my profile
+⭐ Thanks for visiting my profilehttps://chatgpt.com/s/m_6b23dd048ab08191849396c2814a66f4
