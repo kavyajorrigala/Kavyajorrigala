@@ -53,7 +53,7 @@ Technology| Skills
 - Improve problem-solving skills.
 - Learn advanced AI & ML technologies.
 - Contribute to open-source projects.
-- Become a successful software developer.
+- Become a successful software developer
 
 ---
 
@@ -67,3 +67,4 @@ Technology| Skills
 <div align="center">💜 "Dream Big, Learn Every Day, Build Something Amazing!"
 
 ⭐ Thanks for visiting my profile
+![J Kavya GitHub Banner](banner.png)
