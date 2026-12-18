@@ -67,4 +67,3 @@ Technology| Skills
 <div align="center">💜 "Dream Big, Learn Every Day, Build Something Amazing!"
 
 ⭐ Thanks for visiting my profile
-file_000000003d2c8211acde7b4fdbee4ee5.png
